@@ -8,7 +8,7 @@ Estudiante de la Universidad Técnica Estatal de Quevedo (UTEQ) | Quevedo, Ecuad
 
 **Otras Certificaciones Académicas y Organismos**
 - Presupuesto Participativo como Estrategia de Desarrollo Local - Universidad Técnica Estatal de Quevedo (UTEQ) (Ago. 2026)
-- Entendiendo la resistencia a los antimicrobianos en la alimentación y la agricultura - Organización de las Naciones Unidas para la Alimentación y la Agricultura (FAO) (Ene. 2025) | Verificar credencial: https://www.coursera.org/account/accomplishments/verify/84L5E0VF7YG3  
+- Entendiendo la resistencia a los antimicrobianos en la alimentación y la agricultura - Organización de las Naciones Unidas para la Alimentación y la Agricultura (FAO) (Ene. 2025) | Verificar credencial: https://elearning.fao.org/badges/badge.php?hash=20895ca334d9e24fe49d68e7c22b909f681d1509 
 
 **Enlaces Profesionales**
 - Perfil en LinkedIn: https://www.linkedin.com/in/jordan-rogelio-bravo-martillo-3a6b06381
